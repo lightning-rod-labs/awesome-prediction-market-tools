@@ -46,6 +46,7 @@ Oddpool aggregates cross-venue prediction market data across platforms like Poly
 
 - [Alphascope](https://www.alphascope.app/?utm_source=polymark.et) — AI-driven market intelligence engine for prediction markets, delivering real-time signals, research, and probability shifts.
 - [Octagon AI](https://octagonai.co/?utm_source=polymark.et) — Intelligence layer for prediction markets, Understand what's moving the market. Delivering deep research reports with model forecasts and fully cited sources.
+- [PolyAudit](https://polyaudit.site) — Read-only Polymarket wallet & slippage auditor with blind 50/50 out-of-sample backtests, +3¢ copy slippage simulation, 2026 taker fees, and thin-book detection.
 - [Polyfactual](https://www.polyfactual.com/?utm_source=polymark.et) — AI-powered platform blending prediction markets and social narratives to track and trade on event truthfulness.
 - [Polytrader](https://www.polytrader.ai/?utm_source=polymark.et) — AI-Powered Prediction Market Trading – Polytrader enhances Polymarket trading by integrating - AI-driven analysis, automated trading strategies, and social sentiment tracking.
 - [Sportstensor](https://www.sportstensor.com/?utm_source=polymark.et) — Decentralized AI-powered sports prediction platform leveraging collective intelligence and ensemble modeling to uncover persistent market patterns.
